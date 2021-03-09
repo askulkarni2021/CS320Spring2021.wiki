@@ -1,5 +1,5 @@
 # My menu
-[Home][home]
+    [Home][home]
 <br>
 [Local Machine Setup][localmachinesetup]
 <br>
