@@ -2,6 +2,7 @@
 [Home][home]
 <br>
 [Local Machine Setup][localmachinesetup]
+<br>
 [Components and Features][componentsandfeatures]
 
 [home]: https://github.com/askulkarni2021/CS320Spring2021/wiki
