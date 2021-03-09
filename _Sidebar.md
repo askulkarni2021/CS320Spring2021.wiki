@@ -1,7 +1,7 @@
 # My menu
-* [Home][home]
-* [Local Machine Setup][localmachinesetup]
-* [Components and Features][componentsandfeatures]
+[Home][home]
+[Local Machine Setup][localmachinesetup]
+[Components and Features][componentsandfeatures]
 
 [home]: https://github.com/askulkarni2021/CS320Spring2021/wiki
 [localmachinesetup]: https://github.com/askulkarni2021/CS320Spring2021/wiki/Local-Machine-Setup
