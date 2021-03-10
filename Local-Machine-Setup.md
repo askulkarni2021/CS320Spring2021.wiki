@@ -23,17 +23,3 @@ node cs320.js
 ```
 
 This gets your API running on the specified port and should be able to take in requests from the React frontend.
-
-Both things need to be running on your local host for this to work. cd front-end and then run the following command:
-
-```
-npm i
-```
-
-This installs all required dependencies to run the react app locally in your machine. After this you should be able to run the following command:
-
-```
-npm start
-```
-
-This should start a react app on your machine. This run on the 3000 port of the local host and you can have only 1 react app running at a time on a certain host.
