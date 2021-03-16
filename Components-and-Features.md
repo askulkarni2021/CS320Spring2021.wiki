@@ -1,1 +1,1 @@
-temp
+Kudos component
