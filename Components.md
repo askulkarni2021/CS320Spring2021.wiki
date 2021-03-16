@@ -1,19 +1,18 @@
 # Kudo
-Displays a kudo.
-props: to, from, message, key
-used in Home.js line 93
-<br>
+Displays a kudo.<br>
+props: to, from, message, key<br>
+used in Home.js <br>
 `{kudos && employees[5] ? kudos.map((kudo, index) => { `
 <br>
 `     return <Kudo to={employees[kudo.to].name} from={employees[kudo.from].name} message={kudo.kudo} key={index}/>` 
 <br>
 `}) : 'loading'  }`
-
+<br>
 # Emoji
-Properly displays an emoji in react (w/ proper attributes)
-props: symbol, label
-used whenever an emoji is needed
+Properly displays an emoji in react (w/ proper attributes)<br>
+props: symbol, label<br>
+used whenever an emoji is needed<br>
 
 # Navbar
-Navbar component
-props: logout(logout function passed down from App.js)
+Navbar component<br>
+props: logout(logout function passed down from App.js)<br>
