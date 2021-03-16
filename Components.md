@@ -1,5 +1,5 @@
 # Kudo
-Displays a kudo.<br>
+Displays a kudo<br>
 props: to, from, message, key<br>
 used in Home.js <br>
 `{kudos && employees[5] ? kudos.map((kudo, index) => { `
