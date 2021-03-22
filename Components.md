@@ -16,3 +16,9 @@ used whenever an emoji is needed<br>
 # Navbar
 Navbar component<br>
 props: logout(logout function passed down from App.js)<br>
+
+# Rockstar
+Rockstar component<br>
+props: none<br>
+Displays rockstar of the month on the home page.<br>
+Uses the get_rockstar, profile_incoming, and uid_map_name endpoints<br>
