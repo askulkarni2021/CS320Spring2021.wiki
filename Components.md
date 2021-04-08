@@ -1,6 +1,6 @@
-#Add Kudo
+# Add Kudo
 
-#Change Avatar 
+# Change Avatar 
 
 # Emoji
 Properly displays an emoji in react (w/ proper attributes)<br>
@@ -28,4 +28,4 @@ props: none<br>
 Displays rockstar of the month on the home page.<br>
 Uses the get_rockstar, profile_incoming, and uid_map_name endpoints<be>
 
-#Rockstar Kudos
+# Rockstar Kudos
