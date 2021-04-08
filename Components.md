@@ -2,7 +2,8 @@
 Enables a user to create a kudo<br>
 props: getKudos, optional: toggleShowAddKudos<br> 
 Used in Home.js<br>
-```<AddKudo getKudos={props.getKudos}/>```
+```react
+<AddKudo getKudos={props.getKudos}/>```
 
 # Change Avatar 
 
