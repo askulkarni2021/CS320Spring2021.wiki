@@ -1,3 +1,12 @@
+#Add Kudo
+
+#Change Avatar 
+
+# Emoji
+Properly displays an emoji in react (w/ proper attributes)<br>
+props: symbol, label<br>
+used whenever an emoji is needed<br>
+
 # Kudo
 Displays a kudo<br>
 props: to, from, message, key<br>
@@ -8,10 +17,6 @@ used in Home.js <br>
 <br>
 `}) : 'loading'  }`
 <br>
-# Emoji
-Properly displays an emoji in react (w/ proper attributes)<br>
-props: symbol, label<br>
-used whenever an emoji is needed<br>
 
 # Navbar
 Navbar component<br>
@@ -21,4 +26,6 @@ props: logout(logout function passed down from App.js)<br>
 Rockstar component<br>
 props: none<br>
 Displays rockstar of the month on the home page.<br>
-Uses the get_rockstar, profile_incoming, and uid_map_name endpoints<br>
+Uses the get_rockstar, profile_incoming, and uid_map_name endpoints<be>
+
+#Rockstar Kudos
