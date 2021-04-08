@@ -7,6 +7,7 @@ Used in Home.js and Navbar.js<br>
 ```
 
 # Change Avatar 
+Enables user to change their avatar utilizing avatar presets<br>
 
 # Emoji
 Properly displays an emoji in react (w/ proper attributes)<br>
