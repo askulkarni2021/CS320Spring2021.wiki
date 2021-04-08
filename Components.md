@@ -2,7 +2,7 @@
 Enables a user to create a kudo<br>
 props: getKudos, optional: toggleShowAddKudos<br> 
 Used in Home.js<br>
-```html
+```jsx
 <AddKudo getKudos={props.getKudos}/>
 ```
 
