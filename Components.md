@@ -1,7 +1,7 @@
 # Add Kudo
 Enables a user to create a kudo<br>
 props: getKudos, optional: toggleShowAddKudos<br> 
-Used in Home.js<br>
+Used in Home.js and Navbar.js<br>
 ```jsx
 <AddKudo getKudos={props.getKudos}/>
 ```
@@ -18,7 +18,7 @@ Displays a kudo<br>
 props: to, from, message, key<br>
 used in Home.js <br>
 ```jsx
-{kudos && employees[5] ? kudos.map((kudo, index) => { return <Kudo to={employees[kudo.to].name} from={employees[kudo.from].name} message={kudo.kudo} key={index}/> }) : 'loading'  }`
+{kudos && employees[5] ? kudos.map((kudo, index) => { return <Kudo to={employees[kudo.to].name} from={employees[kudo.from].name} message={kudo.kudo} key={index}/> }) : 'loading' }
 ```
 
 # Navbar
