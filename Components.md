@@ -17,12 +17,9 @@ used whenever an emoji is needed<br>
 Displays a kudo<br>
 props: to, from, message, key<br>
 used in Home.js <br>
-`{kudos && employees[5] ? kudos.map((kudo, index) => { `
-<br>
-`     return <Kudo to={employees[kudo.to].name} from={employees[kudo.from].name} message={kudo.kudo} key={index}/>` 
-<br>
-`}) : 'loading'  }`
-<br>
+```jsx
+{kudos && employees[5] ? kudos.map((kudo, index) => { return <Kudo to={employees[kudo.to].name} from={employees[kudo.from].name} message={kudo.kudo} key={index}/> }) : 'loading'  }`
+```
 
 # Navbar
 Navbar component<br>
