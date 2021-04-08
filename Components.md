@@ -1,4 +1,6 @@
 # Add Kudo
+Enables a user to create a kudo<br>
+props: getKudos, optional: toggleShowAddKudos<br> 
 
 # Change Avatar 
 
